@@ -12,6 +12,7 @@
 |---|---|---|
 | [geo-atlas](https://github.com/Nastoiker/FMfcgzQjgzlQXkTsHKKFhzGkHFcVSBrS) | Аналитический кабинет для компаний с филиалами: метрики, отзывы, выгрузка CSV. Запуск одной командой, C4-схемы, ADR | NestJS, React, PostgreSQL, MUI, Docker |
 | [construction-crm-test](https://github.com/Nastoiker/construction-crm-test) · [демо](https://nastoiker.github.io/construction-crm-test/) | Мини-CRM «объекты и задачи» с ролями; права на уровне БД (RLS), e2e и security-тесты, CI | React, Supabase, TanStack Query, Playwright |
+| [flowing-delivery](https://github.com/Nastoiker/flowing-delivery) | Сервис доставки еды: оформление заказа через сагу и транзакции, загрузка файлов в S3, health-пробы; деплой в Kubernetes (kind локально, k3s на сервере) через GitHub Actions | NestJS, React, PostgreSQL, RabbitMQ, Kubernetes |
 | [flowing-short](https://github.com/Nastoiker/flowing-short) | Сервис коротких видео: лента, авторы, события через Kafka | Next.js, NestJS, Prisma, Kafka, Docker Compose |
 
 ### Из рабочих задач (код закрытый)
@@ -21,7 +22,7 @@
 - **Сервис поддоменов на Go** — очередь задач в PostgreSQL с блокировками, проверка DNS, автоматический TLS.
 
 ### Стек
-`TypeScript` `Node.js` `NestJS` `Fastify` `React` `Next.js` `React Query` `Go` `PostgreSQL` `Redis` `BullMQ` `NATS` `Kafka` `Prisma` `TypeORM` `Jest` `Playwright` `Docker` `Nginx` `GitLab CI/CD`
+`TypeScript` `Node.js` `NestJS` `Fastify` `React` `Next.js` `React Query` `Go` `PostgreSQL` `Redis` `BullMQ` `NATS` `Kafka` `RabbitMQ` `Prisma` `TypeORM` `Jest` `Playwright` `Docker` `Kubernetes` `Nginx` `GitLab CI/CD`
 
 ### Связаться
 Telegram: [@DensyIT](https://t.me/DensyIT) · Открыт к удалённой работе, Москва/Санкт-Петербург — с переездом.

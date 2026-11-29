@@ -1,29 +1,27 @@
-### Hi there 👋
-- 🔭  At the moment I am fullstack developer
-- Codewars: https://www.codewars.com/users/Nastoiker
-# Languages and Tools
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React Hook Form](https://img.shields.io/static/v1?style=for-the-badge&message=React+Hook+Form&color=EC5990&logo=React+Hook+Form&logoColor=FFFFFF&label=)
-![React Query](https://img.shields.io/static/v1?style=for-the-badge&message=React+Query&color=FF4154&logo=React+Query&logoColor=FFFFFF&label=)
-![React Router](https://img.shields.io/static/v1?style=for-the-badge&message=React+Router&color=CA4245&logo=React+Router&logoColor=FFFFFF&label=)
-![RabbitMQ](https://img.shields.io/badge/Rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white)
-![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-191616?style=for-the-badge&logo=figma)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-FFFFFF.svg?style=for-the-badge&logo=docker&logoColor=blue)
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/static/v1?style=for-the-badge&message=MongoDB&color=47A248&logo=MongoDB&logoColor=FFFFFF&label=)
-![Mongoose](https://img.shields.io/static/v1?style=for-the-badge&message=Mongoose&color=880000&logo=Mongoose&logoColor=FFFFFF&label=)
-[![Nest.js](https://img.shields.io/badge/Nest.js-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)](https://nestjs.com/)
-[![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
-[![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Webpack](https://img.shields.io/badge/Webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black)](https://webpack.js.org/)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/gitlab%20ci-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
+## Дамир Дамбинов — Fullstack-разработчик
+
+**Node.js · NestJS · React · TypeScript · Go** — почти 5 лет коммерческой разработки, из них 3,5 года в финтехе.
+
+Делал CRM для банковских гарантий, страхования и лизинга: больше **55 000 заявок**, интеграции со **Сбером, Ингосстрахом, МТС Банком и Т-Банком**. Люблю задачи на стыке с чужими системами: очереди, повторы, лимиты запросов, вебхуки, — и довожу сервисы до продакшена сам.
+
+Каждый день работаю с ИИ-агентами (Claude Code, Codex): архитектура и контракты — мои, агенты пишут части, я ревьюю и тестирую.
+
+### Проекты
+
+| Проект | Что это | Стек |
+|---|---|---|
+| [geo-atlas](https://github.com/Nastoiker/geo-atlas) | Аналитический кабинет для компаний с филиалами: метрики, отзывы, выгрузка CSV. Запуск одной командой, C4-схемы, ADR | NestJS, React, PostgreSQL, MUI, Docker |
+| [construction-crm-test](https://github.com/Nastoiker/construction-crm-test) · [демо](https://nastoiker.github.io/construction-crm-test/) | Мини-CRM «объекты и задачи» с ролями; права на уровне БД (RLS), e2e и security-тесты, CI | React, Supabase, TanStack Query, Playwright |
+| [flowing-short](https://github.com/Nastoiker/flowing-short) | Сервис коротких видео: лента, авторы, события через Kafka | Next.js, NestJS, Prisma, Kafka, Docker Compose |
+
+### Из рабочих задач (код закрытый)
+- **Сервис обмена с AmoCRM** — NestJS + NATS + BullMQ, общий ограничитель частоты на Redis: лимит 7 запросов/с держится при нескольких копиях сервиса.
+- **ГОСТ-прокси для API Ингосстраха** — Nginx + OpenSSL GOST и клиентские сертификаты, которые Node.js не поддерживает.
+- **Приём вебхуков банков** — Fastify: сразу 200, событие в очередь, обработка отдельно с повторами.
+- **Сервис поддоменов на Go** — очередь задач в PostgreSQL с блокировками, проверка DNS, автоматический TLS.
+
+### Стек
+`TypeScript` `Node.js` `NestJS` `Fastify` `React` `Next.js` `React Query` `Go` `PostgreSQL` `Redis` `BullMQ` `NATS` `Kafka` `Prisma` `TypeORM` `Jest` `Playwright` `Docker` `Nginx` `GitLab CI/CD`
+
+### Связаться
+Telegram: [@DensyIT](https://t.me/DensyIT) · Открыт к удалённой работе, Москва/Санкт-Петербург — с переездом.
